@@ -1,3 +1,1 @@
-this is Clifftop Ombudsmanship GOt-CHa’s Home wiki page
-
-this, in present development, seems like the partner to my Azure DevOps Zuoken Wiki’s [Home](https://dev.azure.com/a665566/Zuoken/_wiki/wikis/Zuoken.wiki) wiki page
+This is Clifftop Ombudsmanship GOt-CHa’s Home wiki page. This, in present development, seems like the partner to my Azure DevOps work, which replaces what I was doing using GitLab. Where GitLitBit was the name I was using for GOt-CHa’s partner project there, the names I've chosen for my project and its repos with Azure DevOps are _Dungeons & Dragons_ product identities, so I'm privatizing that part of Idempotent Schema. Apollon (a665566)’s Clifftop is the beginning of anything public there.
